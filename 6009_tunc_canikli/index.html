@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <title>Document</title>
+    <style>
+        /* baskınlık düzeyi en düşük olan */
+        *{
+            color: aqua /* !important: baskınlık düzeyi en düşük olsa bile en önemli seçici haline getirebilir. */; 
+            
+
+        }
+        /* (etiket)baskınlık düzeyi evrenselden yüksek */
+        p{
+            color: red;
+        }
+        /* (id)baskınlık düzeyi classtan etiketten */ 
+        #paragraf1{
+            color: black;
+        }
+        #paragraf2{
+            color: blue;
+        }
+        /* (class) baskınlık düzeyi etiketten yüksek */ 
+        .paragraf{ 
+            color: green;
+            
+        }
+    </style>
+</head>
+<body class="paragraf">
+    <p style="color: purple;" id="paragraf1" class="paragraf">1.paragraf</p>
+    <p id="paragraf2" class="paragraf">2.parargaf</p>
+    <p class="paragraf">3.parargaf</p>
+    <p>4.parargaf</p>
+</body>
+</html>
