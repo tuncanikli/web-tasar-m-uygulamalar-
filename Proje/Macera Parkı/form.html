@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Şikayet&Öneri</title>
+  <style>
+    body{
+      font-family: Arial , sans-serif
+    }
+    #form{
+      border:1px solid black;
+      width:500px;
+      height:500px;
+      margin:0 auto;
+  }
+  div{
+    background-color:lightgray;
+  }
+  button{
+  border: none ;
+  box-shadow: 5px 5px 10px red;
+  border-radius: 10px;
+  height: 40px;
+  width: 100px;
+  background-color: white;
+  transition: width 2s;
+  }
+  </style>
+</head>
+<body>
+  
+  <div id="form">
+    <form action="get" >
+      <h1 style="text-align:center;">Şikayet Öneri Formu</h1>
+      <label for="sikayet" style="margin:10px; margin" >Şikayetiniz & Öneriniz:</label>
+      <input type="explanation" id="sikayet" style="width:200px;" ><br><br>
+      <label for="adSoyad" style="margin:10px;">Ad-Soyad:</label>
+      <input type="text" id="adSoyad" style="width:200px;"><br><br>
+      <label for="eposta" style="margin: 10px;">E-Posta Adresi:</label>
+      <input type="text" id="eposta" style="width:200px;"><br><br>
+      <button type="submit" style="margin:10px;">Gönder</button>
+      
+    </form>
+  </div>
+</body>
+</html>

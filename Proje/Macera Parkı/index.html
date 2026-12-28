@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <title>Macera Park - Maksimum Eğlence</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    .iletisim
+    {
+      height: 100px;
+    }
+    .baslik {
+      color: green;
+      font-size: 25px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .slogan {
+      color: darkblue;
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    #tablo {
+      text-align: center;
+      width: 350px;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    #tablo th,
+    #tablo td {
+      padding: 8px;
+    }
+
+    #tabBaslik {
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .rezervasyon-btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 18px;
+      padding: 10px 20px;
+      background-color: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .rezervasyon-btn:hover {
+      background-color: darkgreen;
+    }
+
+    .navigator {
+      background-color: green;
+      padding: 15px 25px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .navigator a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .navigator a:hover {
+      text-decoration: underline;
+    }
+    #forum{
+      font-size: 15px;
+    }
+
+    .test
+    {
+      width: 200px;
+      height: 150px;
+      background-color: yellow;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="navigator">
+    <a href="#anasayfaa">Ana Sayfa</a>
+    <a href="#fiyatlarr">Fiyatlar</a>
+    <a href="#fiyatlarr">Saatler</a>
+    <a href="#forum1">İletişim</a>
+    <a href="form.html">Şikayet & Öneri</a>
+  </div>
+
+  <div class="baslik" name="anasayfaa">Macera Parkı'na Hoş Geldiniz!</div>
+  <div class="slogan">Her türlü makine ve eğlence burada, Türkiye'nin en büyük eğlence parkı!</div>
+
+  <table border="1" id="tablo" name="fiyatlarr">
+    <caption id="tabBaslik">Haftalık Çalışma Saatleri ve Fiyat Listesi</caption>
+    <tr>
+      <th>Gün</th>
+      <th>Çalışma Saatleri</th>
+      <th>Giriş Ücreti</th>
+    </tr>
+    <tr>
+      <td>Hafta İçi</td>
+      <td>10.00 - 21.00</td>
+      <td>500 TL</td>
+    </tr>
+    <tr>
+      <td>Hafta Sonu</td>
+      <td>12.00 - 20.00</td>
+      <td>650 TL</td>
+    </tr>
+  </table>
+  <form action="veri.html" method="get">
+    <label for="txtAd">İsminiz</label>
+    <input type="text" name="txtAd" required placeholder="İsminiz">
+    <br><br>
+      <label for="sayi">Kaç Kişi olıucaksınıız</label>
+      <input type="number" name="sayi" required placeholder="Kaç kişi olıucaksınıız" min="1" max="15">
+      <br><br>
+    <label for="tarih">Baslangic Tarihi:</label>
+    <input type="date" id="tarih" name="tarih" value="2026-11-30">
+    <br><br>
+  </form>
+  
+  
+  
+  <a href="odeme.html" class="rezervasyon-btn">Rezervasyon İçin Tıkla</a>
+    <div id="form">
+      <form action="get" id="forum" name="forum1" >
+        <h1>Bize Ulasmak icin</h1>
+        <div>Telefon No: 0212 1212 2634</div>
+        <div>E posta: iletisim@maceraparki.com</div>
+        <div>Adres: Bahçeşehir İstanbul</div>
+        <div>Bize Ulasmak icin</div>
+        <label for="ulasim"></label>
+        <textarea id="aciklama" name="aciklama" cols="30" rows="10">
+      </form> 
+</body>
+
+</html>
